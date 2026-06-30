@@ -1,0 +1,10 @@
+{
+  "name": "Fixify",
+  "description": "Hyperlocal community problem solver allowing citizens to report, verify, track, and resolve neighborhood issues with intelligent AI categorization and gamified engagement.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
